@@ -1,0 +1,7 @@
+: 1773571968:0;git init
+: 1773572036:0;npm run dev
+: 1773572291:0;claude
+: 1773572847:0;npm run dev
+: 1773574614:0;git remote add origin git@github.com:swforge/template-app.git\
+git branch -M main\
+git push -u origin main

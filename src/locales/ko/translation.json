@@ -1,0 +1,32 @@
+{
+  "common": {
+    "back": "← 뒤로"
+  },
+  "lobby": {
+    "title": "내 게임",
+    "subtitle": "P2P 멀티플레이어 템플릿",
+    "yourName": "닉네임",
+    "createGame": "게임 만들기",
+    "joinGame": "게임 참가",
+    "numPlayers": "플레이어 수",
+    "nPlayers": "{{n}}명",
+    "hostAlert": "당신은 <strong>플레이어 1 (호스트)</strong>가 됩니다. 방 코드를 다른 플레이어에게 공유하세요. 게임 중에는 이 탭을 닫지 마세요.",
+    "createRoom": "방 만들기",
+    "roomCode": "방 코드",
+    "numPlayersMustMatch": "플레이어 수 (호스트와 동일해야 함)",
+    "yourPlayerSlot": "참가 슬롯",
+    "playerN": "플레이어 {{n}}",
+    "joinRoom": "방 참가"
+  },
+  "room": {
+    "connectionError": "연결 오류",
+    "backToLobby": "로비로 돌아가기",
+    "waitingForPlayers": "플레이어 대기 중...",
+    "connectingToHost": "호스트에 연결 중...",
+    "shareRoomCode": "방 코드를 공유하세요:",
+    "copyInviteLink": "초대 링크 복사",
+    "leaveRoom": "방 나가기",
+    "roomInfo": "방: <strong>{{matchID}}</strong> · 당신은 <strong>{{playerName}}</strong>",
+    "playerN": "플레이어 {{n}}"
+  }
+}

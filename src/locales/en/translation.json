@@ -1,0 +1,32 @@
+{
+  "common": {
+    "back": "← Back"
+  },
+  "lobby": {
+    "title": "My Game",
+    "subtitle": "P2P Multiplayer Template",
+    "yourName": "Your Name",
+    "createGame": "Create Game",
+    "joinGame": "Join Game",
+    "numPlayers": "Number of Players",
+    "nPlayers": "{{n}} Players",
+    "hostAlert": "You will be <strong>Player 1 (host)</strong>. Share the room code with others. Keep this tab open during the game.",
+    "createRoom": "Create Room",
+    "roomCode": "Room Code",
+    "numPlayersMustMatch": "Number of Players (must match host)",
+    "yourPlayerSlot": "Your Player Slot",
+    "playerN": "Player {{n}}",
+    "joinRoom": "Join Room"
+  },
+  "room": {
+    "connectionError": "Connection Error",
+    "backToLobby": "Back to Lobby",
+    "waitingForPlayers": "Waiting for players...",
+    "connectingToHost": "Connecting to host...",
+    "shareRoomCode": "Share this room code:",
+    "copyInviteLink": "Copy invite link",
+    "leaveRoom": "Leave Room",
+    "roomInfo": "Room: <strong>{{matchID}}</strong> · You are <strong>{{playerName}}</strong>",
+    "playerN": "Player {{n}}"
+  }
+}
