@@ -5,3 +5,5 @@
 : 1773574614:0;git remote add origin git@github.com:swforge/template-app.git\
 git branch -M main\
 git push -u origin main
+: 1773695198:0;exit
+: 1773695209:0;claude
