@@ -3,8 +3,8 @@ import React, { useEffect } from 'react';
 import ReactDOM from 'react-dom/client';
 import { HashRouter } from 'react-router-dom';
 
-import { App } from './App';
 import { initAnalytics } from './analytics';
+import { App } from './App';
 import i18n from './i18n';
 import { languageAtom } from './store/atoms';
 
@@ -26,5 +26,5 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
         <App />
       </HashRouter>
     </Provider>
-  </React.StrictMode>,
+  </React.StrictMode>
 );

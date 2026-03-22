@@ -31,6 +31,11 @@ export default [
         clearTimeout: 'readonly',
         setInterval: 'readonly',
         clearInterval: 'readonly',
+        localStorage: 'readonly',
+        KeyboardEvent: 'readonly',
+        Math: 'readonly',
+        Array: 'readonly',
+        Promise: 'readonly',
       },
     },
     settings: {
@@ -64,7 +69,7 @@ export default [
     },
   },
   {
-    files: ['vite.config.ts', 'vitest.setup.ts'],
+    files: ['vite.config.ts', 'vitest.setup.ts', 'src/i18n.ts'],
     rules: {
       'import/no-default-export': 'off',
     },
