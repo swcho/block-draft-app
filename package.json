@@ -1,5 +1,5 @@
 {
-  "name": "template-app",
+  "name": "block-draft-app",
   "version": "1.0.0",
   "main": "index.js",
   "type": "module",
@@ -12,7 +12,7 @@
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "BASE_URL=/block-draft/ tsc -b && BASE_URL=/block-draft/ vite build && gh-pages -d dist -r git@github.com:swforge/block-draft.git"
   },
   "keywords": [],
   "author": "",
